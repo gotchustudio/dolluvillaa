@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dollu Villa | Holiday Home in Dakshinkali, Nepal</title>
+  <meta name="description" content="Dollu Villa is a holiday home on Monastery Road, Dakshinkali, Bagmati Province 44600, Nepal. Contact 985-7070491 to confirm stay details.">
+  <meta name="theme-color" content="#253D32">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dollu Villa | Holiday Home in Dakshinkali">
+  <meta property="og:description" content="Dollu Villa, Monastery Road, Dakshinkali, Bagmati Province 44600, Nepal. Phone: 985-7070491.">
+  <meta property="og:image" content="assets/images/hero.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    /* DEMO ONLY: if a local image is missing, show a free-to-use Nepal photo from Unsplash (hotlinked, Unsplash License),
+       then a random placeholder as last resort. Delete this block and add real files to assets/images/ for production. */
+    window.demoImg=function(img){
+      var n=(img.getAttribute('src')||'img').split('/').pop().replace(/\.\w+$/,'');
+      var w=parseInt(img.getAttribute('width'))||1400,h=parseInt(img.getAttribute('height'))||1000;
+      var U={'hero':'1718180555560-0c5f890f8098','architecture-1':'1614209466587-1ab355e015ba','architecture-2':'1667999164091-af4b99bdde32','atmosphere-1':'1771692575994-7670217964e6','pool-1':'1562462181-b228e3cff9ad','pool-2':'1774247823726-855b031f3b49','garden-1':'1667999164474-877a8fe15e0e','nature-1':'1606710607626-350820daa247','room-1':'1670922867539-98a8bb1f65b5','room-detail-1':'1614209466870-66318b9b2d5f','villa-1':'1667999163623-c12b9649577c','villa-detail-1':'1674788325730-25f58337b918','family-room-1':'1718179634911-8551f8b0cccf','family-detail-1':'1731491435516-566d6d1e3141','suite-1':'1696576834819-37a40bfd21c6','suite-detail-1':'1511215579272-6192432f83bc','dining-1':'1682862279256-b2a9e4f3d22c','dining-2':'1588644525273-f37b60d78512','romance-1':'1518002054494-3a6f94352e9d','family-1':'1572109801525-0bb0272e8579','gallery-1':'1776565878579-79a35d85fc9d','gallery-2':'1589803151163-b099044bb1fb','gallery-3':'1771692573327-a354fb9607dd','gallery-4':'1545919781-7c41dfce6744','gallery-5':'1568713852801-44dd04bbff05','gallery-6':'1636513988093-126e51dee32d','gallery-7':'1718179620334-b1d5056ed607','final':'1776565878573-1af5f4ac6da0'};
+      img.removeAttribute('srcset');
+      if(!img.dataset.d&&U[n]){img.dataset.d='1';img.src='https://images.unsplash.com/photo-'+U[n]+'?auto=format&fit=crop&q=70&w='+Math.min(1800,Math.max(900,w));return;}
+      if(img.dataset.d!=='2'){img.dataset.d='2';img.src='https://picsum.photos/seed/nrb-'+n+'/'+w+'/'+h;return;}
+      img.style.display='none';
+    };
+  </script>
+  <!-- Structured data is omitted because additional business details have not been confirmed. -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Entrance veil -->
+  <div class="veil" aria-hidden="true">
+    <div class="veil__mark"><span>Dollu</span><span>Villa</span></div>
+    <div class="veil__line"></div>
+  </div>
+
+  <!-- A. NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#home" aria-label="Dollu Villa — home">
+        <svg class="brand__glyph" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4c3 6 3 10 0 14-3-4-3-8 0-14zM8 22c5-1 9 0 12 4-4 2-9 2-12-4zm24 0c-3 6-8 6-12 4 3-4 7-5 12-4zM20 28c2 3 2 6 0 8-2-2-2-5 0-8z" fill="currentColor"/></svg>
+        <span class="brand__text"><b>Dollu</b><i>Villa</i></span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#stay">Stay</a>
+        <a href="#experiences">Stay information</a>
+        <a href="#dining">Plan your stay</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn--solid nav__cta" href="#reserve" data-magnetic><span>Contact us</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__bg art art--forest"></div>
+    <nav class="menu__links" aria-label="Mobile">
+      <a href="#home"><i>01</i>Home</a>
+      <a href="#stay"><i>02</i>Stay</a>
+      <a href="#experiences"><i>03</i>Stay information</a>
+      <a href="#dining"><i>04</i>Plan your stay</a>
+      <a href="#gallery"><i>05</i>Gallery</a>
+      <a href="#about"><i>06</i>About</a>
+      <a href="#contact"><i>07</i>Contact</a>
+    </nav>
+    <a class="btn btn--light menu__cta" href="#reserve"><span>Contact us</span></a>
+  </div>
+
+  <main id="main">
+
+  <!-- B. HERO -->
+  <section class="hero" id="home" aria-label="Welcome">
+    <div class="hero__media">
+      <div class="art art--dawn hero__art" data-parallax="0.18"></div>
+      <video class="hero__video" muted loop playsinline preload="metadata" poster="assets/images/hero.webp" aria-hidden="true" tabindex="-1">
+        <source src="assets/videos/hero.mp4" type="video/mp4">
+      </video>
+      <img class="hero__img" src="assets/images/hero.webp" alt="" width="1920" height="1080" fetchpriority="high" onerror="demoImg(this)">
+      <div class="hero__shade"></div>
+    </div>
+    <div class="hero__content">
+      <p class="eyebrow hero__eyebrow">Holiday Home · Dakshinkali, Nepal</p>
+      <h1 class="hero__title" aria-label="Dollu Villa, a holiday home in Dakshinkali, Nepal.">
+        <span class="line"><span>Welcome to</span></span>
+        <span class="line"><span><em>Dollu</em></span></span>
+        <span class="line"><span>Villa.</span></span>
+      </h1>
+      <p class="hero__lede">A holiday home on Monastery Road in Dakshinkali. Contact Dollu Villa to confirm availability and stay details.</p>
+      <div class="hero__actions">
+        <a class="btn btn--light" href="tel:+9779857070491" data-magnetic><span>Call Dollu Villa</span></a>
+        <a class="btn btn--ghost" href="#contact"><span>View location</span></a>
+      </div>
+    </div>
+    <div class="hero__foot">
+      <span class="hero__concept">Illustrative images — not verified Dollu Villa photographs</span>
+      <a class="hero__scroll" href="#intro" aria-label="Scroll to introduction"><span>Scroll</span><i></i></a>
+    </div>
+  </section>
+
+  <!-- C. INTRODUCTION -->
+  <section class="intro section" id="intro">
+    <div class="wrap intro__grid">
+      <div class="intro__text">
+        <p class="eyebrow" data-reveal>Dollu Villa</p>
+        <h2 class="display" data-split>A holiday home in <em>Dakshinkali.</em></h2>
+        <p class="lede" data-reveal>Dollu Villa is a holiday home at Monastery Road, Dakshinkali, Bagmati Province 44600, Nepal.</p>
+        <p data-reveal>Contact Dollu Villa directly to confirm availability, facilities, rates, and other stay details.</p>
+        <a class="link-arrow" href="#contact" data-reveal><span>Contact details</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+      </div>
+      <div class="intro__imgs">
+        <figure class="frame frame--tall reveal-img" data-lightbox data-caption="Architecture — concept image">
+          <div class="art art--stone" data-parallax="0.08"></div>
+          <img src="assets/images/architecture-1.webp" alt="Illustrative pavilion image, not a verified Dollu Villa photograph" loading="lazy" width="900" height="1200" onerror="demoImg(this)">
+          <figcaption class="tag">Illustrative image · Not Dollu Villa</figcaption>
+        </figure>
+        <figure class="frame frame--small reveal-img" data-lightbox data-caption="Atmosphere — concept image">
+          <div class="art art--water" data-parallax="0.12"></div>
+          <img src="assets/images/atmosphere-1.webp" alt="Illustrative water and foliage image, not a verified Dollu Villa photograph" loading="lazy" width="700" height="800" onerror="demoImg(this)">
+          <figcaption class="tag">Illustrative image · Not Dollu Villa</figcaption>
+        </figure>
+        <p class="intro__note" data-reveal>Monastery Road, Dakshinkali, Bagmati Province 44600, Nepal</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- D. STAY -->
+  <section class="stay section section--sand" id="stay">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" data-reveal>Stay</p>
+        <h2 class="display" data-split>Plan your <em>stay.</em></h2>
+        <p class="sec-head__side" data-reveal>Availability, facilities, rates, and other stay details have not been confirmed. Contact Dollu Villa for current information.</p>
+      </header>
+
+      <div class="stay__layout">
+        <div class="stay__tabs" role="tablist" aria-label="Stay information topics">
+          <button role="tab" id="tab-0" aria-selected="true" aria-controls="panel-0" class="stay__tab is-active" data-i="0"><i>01</i><span>Overview</span></button>
+          <button role="tab" id="tab-1" aria-selected="false" aria-controls="panel-0" class="stay__tab" data-i="1" tabindex="-1"><i>02</i><span>Availability</span></button>
+          <button role="tab" id="tab-2" aria-selected="false" aria-controls="panel-0" class="stay__tab" data-i="2" tabindex="-1"><i>03</i><span>Rates</span></button>
+          <button role="tab" id="tab-3" aria-selected="false" aria-controls="panel-0" class="stay__tab" data-i="3" tabindex="-1"><i>04</i><span>Stay details</span></button>
+          <p class="stay__hint">Select a topic. Unconfirmed details are not listed.</p>
+        </div>
+
+        <div class="stay__stage" id="panel-0" role="tabpanel" aria-labelledby="tab-0" aria-live="polite">
+          <div class="stay__images">
+            <figure class="frame stay__main" data-lightbox data-caption="Accommodation — concept image">
+              <div class="art art--room stay__art" id="stayArt"></div>
+              <img id="stayImg" src="assets/images/room-1.webp" alt="Illustrative bedroom image, not a verified Dollu Villa photograph" loading="lazy" width="1100" height="1300" onerror="demoImg(this)">
+              <figcaption class="tag">Illustrative image · <span id="stayTag">Overview</span></figcaption>
+            </figure>
+            <figure class="frame stay__detail">
+              <div class="art art--linen" id="stayArt2"></div>
+              <img id="stayImg2" src="assets/images/room-detail-1.webp" alt="Illustrative interior detail, not a verified Dollu Villa photograph" loading="lazy" width="600" height="760" onerror="demoImg(this)">
+            </figure>
+          </div>
+          <div class="stay__info">
+            <p class="eyebrow eyebrow--dark" id="stayNum">01 / 04</p>
+            <h3 class="stay__name" id="stayName">Overview</h3>
+            <p class="stay__desc" id="stayDesc">Dollu Villa is a holiday home on Monastery Road, Dakshinkali. Contact Dollu Villa to confirm stay details.</p>
+            <dl class="specs">
+              <div><dt>Guests</dt><dd id="stayGuests">Not confirmed</dd></div>
+              <div><dt>Bed</dt><dd id="stayBed">Not confirmed</dd></div>
+              <div><dt>Facilities</dt><dd id="stayAmen">Not confirmed</dd></div>
+              <div><dt>Rate</dt><dd id="stayRate">Not confirmed</dd></div>
+            </dl>
+            <div class="stay__cta">
+              <a class="btn btn--solid" href="#reserve" id="stayReserve"><span>Ask about this topic</span></a>
+              <a class="link-arrow" href="#gallery"><span>View gallery</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- E. EXPERIENCES -->
+  <section class="exp section section--forest" id="experiences">
+    <div class="wrap">
+      <header class="sec-head sec-head--light">
+        <p class="eyebrow" data-reveal>Stay information</p>
+        <h2 class="display" data-split>Details to <em>confirm.</em></h2>
+        <p class="sec-head__side" data-reveal>No activities or facilities are listed because they have not been confirmed.</p>
+      </header>
+      <div class="exp__rail">
+        <article class="exp__item exp__item--a">
+          <figure class="frame reveal-img" data-lightbox data-caption="Illustrative image — not Dollu Villa"><div class="art art--water" data-parallax="0.1"></div><img src="assets/images/pool-1.webp" alt="Illustrative water scene; not a verified Dollu Villa photograph" loading="lazy" width="1200" height="800" onerror="demoImg(this)"><figcaption class="tag">Illustrative image</figcaption></figure>
+          <div class="exp__copy"><span class="num">01</span><h3>Availability</h3><p>Contact Dollu Villa to confirm available dates.</p></div>
+        </article>
+        <article class="exp__item exp__item--b">
+          <figure class="frame reveal-img" data-lightbox data-caption="Illustrative image — not Dollu Villa"><div class="art art--jungle" data-parallax="0.1"></div><img src="assets/images/nature-1.webp" alt="Illustrative landscape; not a verified Dollu Villa photograph" loading="lazy" width="800" height="1100" onerror="demoImg(this)"><figcaption class="tag">Illustrative image</figcaption></figure>
+          <div class="exp__copy"><span class="num">02</span><h3>Facilities</h3><p>Facilities have not been confirmed. Contact Dollu Villa for details.</p></div>
+        </article>
+        <article class="exp__item exp__item--c">
+          <figure class="frame reveal-img" data-lightbox data-caption="Illustrative image — not Dollu Villa"><div class="art art--dusk" data-parallax="0.1"></div><img src="assets/images/romance-1.webp" alt="Illustrative evening scene; not a verified Dollu Villa photograph" loading="lazy" width="1000" height="1000" onerror="demoImg(this)"><figcaption class="tag">Illustrative image</figcaption></figure>
+          <div class="exp__copy"><span class="num">03</span><h3>Rates</h3><p>Rates have not been confirmed. Contact Dollu Villa for current information.</p></div>
+        </article>
+        <article class="exp__item exp__item--d">
+          <figure class="frame reveal-img" data-lightbox data-caption="Illustrative image — not Dollu Villa"><div class="art art--sun" data-parallax="0.1"></div><img src="assets/images/family-1.webp" alt="Illustrative family scene; not a verified Dollu Villa photograph" loading="lazy" width="900" height="1000" onerror="demoImg(this)"><figcaption class="tag">Illustrative image</figcaption></figure>
+          <div class="exp__copy"><span class="num">04</span><h3>Stay details</h3><p>Contact Dollu Villa to confirm details before planning a stay.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- F. DINING -->
+  <section class="dining section" id="dining">
+    <div class="wrap dining__grid">
+      <div class="dining__imgs">
+        <figure class="frame dining__big reveal-img" data-lightbox data-caption="Illustrative image — not Dollu Villa"><div class="art art--table" data-parallax="0.1"></div><img src="assets/images/dining-1.webp" alt="Illustrative table setting, not a verified Dollu Villa photograph" loading="lazy" width="1100" height="1400" onerror="demoImg(this)"><figcaption class="tag">Illustrative image · Not Dollu Villa</figcaption></figure>
+        <figure class="frame dining__small reveal-img" data-lightbox data-caption="Illustrative image — not Dollu Villa"><div class="art art--ember" data-parallax="0.14"></div><img src="assets/images/dining-2.webp" alt="Illustrative food image, not a verified Dollu Villa photograph" loading="lazy" width="700" height="700" onerror="demoImg(this)"><figcaption class="tag">Illustrative image · Not Dollu Villa</figcaption></figure>
+      </div>
+      <div class="dining__text">
+        <p class="eyebrow eyebrow--dark" data-reveal>Plan your stay</p>
+        <h2 class="display" data-split>Information, <em>without assumptions.</em></h2>
+        <p class="lede" data-reveal>Contact Dollu Villa directly for confirmed information about your stay.</p>
+        <ul class="dining__list" data-reveal>
+          <li><span>Business type</span><b>Holiday Home</b></li>
+          <li><span>Rating</span><b>4.7/5 (145 reviews)</b></li>
+          <li><span>Opening hours</span><b>Not confirmed</b></li>
+          <li><span>Availability &amp; rates</span><b>Contact Dollu Villa</b></li>
+        </ul>
+        <a class="btn btn--outline" href="#contact" data-reveal><span>Contact Dollu Villa</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- G. ARCHITECTURE & ATMOSPHERE -->
+  <section class="atmos" id="atmosphere" aria-label="Architecture and atmosphere">
+    <div class="atmos__pin">
+      <div class="atmos__layer atmos__layer--1 art art--stone"><img src="assets/images/architecture-2.webp" alt="" loading="lazy" onerror="demoImg(this)"></div>
+      <div class="atmos__layer atmos__layer--2 art art--jungle"><img src="assets/images/garden-1.webp" alt="" loading="lazy" onerror="demoImg(this)"></div>
+      <div class="atmos__layer atmos__layer--3 art art--water"><img src="assets/images/pool-2.webp" alt="" loading="lazy" onerror="demoImg(this)"></div>
+      <div class="atmos__shade"></div>
+      <div class="atmos__copy">
+        <p class="eyebrow">Dollu Villa · Dakshinkali</p>
+        <div class="atmos__words">
+          <h2 class="atmos__w is-on" data-w="0">Holiday <em>Home.</em></h2>
+          <h2 class="atmos__w" data-w="1">Monastery <em>Road.</em></h2>
+          <h2 class="atmos__w" data-w="2">Dakshin<em>kali.</em></h2>
+        </div>
+        <p class="atmos__sub">Bagmati Province 44600, Nepal</p>
+      </div>
+      <span class="tag tag--corner">Illustrative imagery · Not Dollu Villa</span>
+    </div>
+  </section>
+
+  <!-- H. GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow eyebrow--dark" data-reveal>Illustrative images</p>
+        <h2 class="display" data-split>A <em>visual preview.</em></h2>
+        <p class="sec-head__side" data-reveal>These images are unchanged illustrative placeholders, not verified photographs of Dollu Villa.</p>
+      </header>
+      <div class="masonry">
+        <figure class="g g--1" data-lightbox data-caption="Illustrative architecture — not Dollu Villa"><div class="art art--dawn"></div><img src="assets/images/gallery-1.webp" alt="Illustrative architecture image, not a verified Dollu Villa photograph" loading="lazy" onerror="demoImg(this)"><figcaption><span>Illustrative architecture</span></figcaption></figure>
+        <figure class="g g--2" data-lightbox data-caption="Illustrative landscape — not Dollu Villa"><div class="art art--jungle"></div><img src="assets/images/gallery-2.webp" alt="Illustrative landscape image, not a verified Dollu Villa photograph" loading="lazy" onerror="demoImg(this)"><figcaption><span>Illustrative landscape</span></figcaption></figure>
+        <figure class="g g--3" data-lightbox data-caption="Illustrative water scene — not Dollu Villa"><div class="art art--water"></div><img src="assets/images/gallery-3.webp" alt="Illustrative water scene, not a verified Dollu Villa photograph" loading="lazy" onerror="demoImg(this)"><figcaption><span>Illustrative water scene</span></figcaption></figure>
+        <figure class="g g--4" data-lightbox data-caption="Illustrative interior detail — not Dollu Villa"><div class="art art--linen"></div><img src="assets/images/gallery-4.webp" alt="Illustrative interior detail, not a verified Dollu Villa photograph" loading="lazy" onerror="demoImg(this)"><figcaption><span>Illustrative interior detail</span></figcaption></figure>
+        <figure class="g g--5" data-lightbox data-caption="Illustrative table setting — not Dollu Villa"><div class="art art--table"></div><img src="assets/images/gallery-5.webp" alt="Illustrative table setting, not a verified Dollu Villa photograph" loading="lazy" onerror="demoImg(this)"><figcaption><span>Illustrative table setting</span></figcaption></figure>
+        <figure class="g g--6" data-lightbox data-caption="Illustrative architectural detail — not Dollu Villa"><div class="art art--stone"></div><img src="assets/images/gallery-6.webp" alt="Illustrative architectural detail, not a verified Dollu Villa photograph" loading="lazy" onerror="demoImg(this)"><figcaption><span>Illustrative architectural detail</span></figcaption></figure>
+        <figure class="g g--7" data-lightbox data-caption="Illustrative evening scene — not Dollu Villa"><div class="art art--dusk"></div><img src="assets/images/gallery-7.webp" alt="Illustrative evening scene, not a verified Dollu Villa photograph" loading="lazy" onerror="demoImg(this)"><figcaption><span>Illustrative evening scene</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- I. ABOUT -->
+  <section class="about section section--ivory-dark" id="about">
+    <div class="wrap about__grid">
+      <div class="about__lead">
+        <p class="eyebrow eyebrow--dark" data-reveal>About Dollu Villa</p>
+        <h2 class="display display--lg" data-split>A holiday home in <em>Dakshinkali.</em></h2>
+      </div>
+      <div class="about__cols">
+        <div data-reveal><h3>Business type</h3><p>Holiday Home</p></div>
+        <div data-reveal><h3>Address</h3><p>Monastery Road, Dakshinkali, Bagmati Province 44600, Nepal</p></div>
+        <div data-reveal><h3>Guest rating</h3><p>4.7/5 from 145 reviews</p></div>
+        <div data-reveal><h3>Opening hours</h3><p>Not confirmed</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- J. LOCATION / CONTACT -->
+  <section class="loc section section--forest" id="contact">
+    <div class="wrap">
+      <header class="sec-head sec-head--light">
+        <p class="eyebrow" data-reveal>Location &amp; contact</p>
+        <h2 class="display" data-split>Find <em>Dollu Villa.</em></h2>
+        <p class="sec-head__side" data-reveal>Monastery Road, Dakshinkali, Bagmati Province 44600, Nepal</p>
+      </header>
+      <div class="loc__grid">
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3534.758591286007!2d85.25980969999999!3d27.631992399999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb3d0078f3bd29%3A0xaffc54f5652423cc!2sDollu%20Villa!5e0!3m2!1sen!2snp!4v1798083844261!5m2!1sen!2snp" title="Google Maps location for Dollu Villa, Monastery Road, Dakshinkali" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="loc__info">
+          <dl>
+            <div><dt>Address</dt><dd>Monastery Road, Dakshinkali, Bagmati Province 44600, Nepal</dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+9779857070491">985-7070491</a></dd></div>
+            <div><dt>Rating</dt><dd>4.7/5 (145 reviews)</dd></div>
+            <div><dt>Opening hours</dt><dd>Not confirmed</dd></div>
+          </dl>
+          <a class="btn btn--light" href="tel:+9779857070491"><span>Call Dollu Villa</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- K. RESERVATION -->
+  <section class="reserve section" id="reserve">
+    <div class="wrap reserve__grid">
+      <div class="reserve__intro">
+        <p class="eyebrow eyebrow--dark" data-reveal>Reservation inquiry</p>
+        <h2 class="display" data-split>Ask about <em>your stay.</em></h2>
+        <p class="lede" data-reveal>Use this demo form to prepare an inquiry, then contact Dollu Villa directly.</p>
+        <p class="demo-badge" data-reveal><b>Demo notice</b> This form is a frontend demonstration. Nothing is sent, no availability is checked and no reservation is made.</p>
+      </div>
+      <form class="form" id="resForm" novalidate>
+        <div class="form__row form__row--2">
+          <div class="field"><label for="checkin">Check-in</label><input type="date" id="checkin" name="checkin" required aria-describedby="e-checkin"><p class="err" id="e-checkin" role="alert"></p></div>
+          <div class="field"><label for="checkout">Check-out</label><input type="date" id="checkout" name="checkout" required aria-describedby="e-checkout"><p class="err" id="e-checkout" role="alert"></p></div>
+        </div>
+        <div class="form__row form__row--2">
+          <div class="field">
+            <label id="gl">Guests</label>
+            <div class="stepper" role="group" aria-labelledby="gl">
+              <button type="button" id="gMinus" aria-label="Fewer guests">−</button>
+              <output id="gVal" for="gMinus gPlus">2 guests</output>
+              <button type="button" id="gPlus" aria-label="More guests">+</button>
+            </div>
+            <input type="hidden" name="guests" id="guests" value="2">
+          </div>
+          <div class="field"><label for="room">Inquiry topic</label>
+            <select id="room" name="room">
+              <option value="">No preference</option>
+              <option>Overview inquiry</option>
+              <option>Availability inquiry</option>
+              <option>Rates inquiry</option>
+              <option>Stay details inquiry</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="name">Guest name</label><input type="text" id="name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name" role="alert"></p></div>
+        <div class="form__row form__row--2">
+          <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" required aria-describedby="e-phone"><p class="err" id="e-phone" role="alert"></p></div>
+          <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required aria-describedby="e-email"><p class="err" id="e-email" role="alert"></p></div>
+        </div>
+        <div class="field"><label for="notes">Special requests <span>(optional)</span></label><textarea id="notes" name="notes" rows="3"></textarea></div>
+        <button class="btn btn--solid btn--wide" type="submit"><span>Check inquiry (demo)</span></button>
+        <div class="form__status" id="formStatus" role="status" aria-live="polite" tabindex="-1"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- L. TESTIMONIALS -->
+  <section class="quotes section section--sand">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-reveal>Guest rating</p>
+      <p class="demo-badge demo-badge--inline" data-reveal>Rating information supplied for Dollu Villa; individual review text is not reproduced.</p>
+      <div class="quotes__track">
+        <blockquote class="q" data-reveal><p>4.7/5</p><footer>Reported guest rating</footer></blockquote>
+        <blockquote class="q" data-reveal><p>145</p><footer>Reviews</footer></blockquote>
+        <blockquote class="q" data-reveal><p>Not confirmed</p><footer>Opening hours</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- M. FINAL CTA -->
+  <section class="final" aria-label="Reserve">
+    <div class="final__bg art art--dusk" data-parallax="0.15"><img src="assets/images/final.webp" alt="" loading="lazy" onerror="demoImg(this)"></div>
+    <div class="final__shade"></div>
+    <div class="final__copy">
+      <p class="eyebrow">Dollu Villa · Dakshinkali</p>
+      <h2 class="display display--xl" data-split>Contact Dollu <em>Villa.</em></h2>
+      <a class="btn btn--light" href="tel:+9779857070491" data-magnetic><span>Call 985-7070491</span></a>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- N. FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#home"><svg class="brand__glyph" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4c3 6 3 10 0 14-3-4-3-8 0-14zM8 22c5-1 9 0 12 4-4 2-9 2-12-4zm24 0c-3 6-8 6-12 4 3-4 7-5 12-4zM20 28c2 3 2 6 0 8-2-2-2-5 0-8z" fill="currentColor"/></svg><span class="brand__text"><b>Dollu</b><i>Villa</i></span></a>
+        <p>Holiday Home · Dakshinkali, Nepal</p>
+        <a class="btn btn--light" href="tel:+9779857070491"><span>Call Dollu Villa</span></a>
+      </div>
+      <nav aria-label="Footer"><h4>Explore</h4><a href="#stay">Stay</a><a href="#experiences">Stay information</a><a href="#dining">Plan your stay</a><a href="#gallery">Images</a><a href="#about">About</a></nav>
+      <div><h4>Contact</h4><p>Monastery Road, Dakshinkali, Bagmati Province 44600, Nepal</p><p><a href="tel:+9779857070491">985-7070491</a></p><p>Opening hours: Not confirmed</p></div>
+      <div><h4>Business details</h4><p>Rating: 4.7/5 (145 reviews)</p><p>Opening hours: Not confirmed</p></div>
+    </div>
+    <div class="wrap footer__base">
+      <span>© <span id="yr">2026</span> Dollu Villa.</span>
+      <span>Illustrative images — not verified Dollu Villa photographs.</span>
+    </div>
+    <div class="footer__word" aria-hidden="true">Dollu Villa</div>
+  </footer>
+
+  <button class="totop" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+
+  <!-- Lightbox -->
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <button class="lb__close" id="lbClose" aria-label="Close viewer">Close ✕</button>
+    <button class="lb__nav lb__nav--prev" id="lbPrev" aria-label="Previous image">←</button>
+    <button class="lb__nav lb__nav--next" id="lbNext" aria-label="Next image">→</button>
+    <div class="lb__stage"><div class="lb__art art" id="lbArt"></div><img id="lbImg" alt=""></div>
+    <p class="lb__cap" id="lbCap"></p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
